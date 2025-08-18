@@ -42,20 +42,12 @@ This is a Laravel-based resume project that showcases your professional profile 
    touch database/database.sqlite
    ```
 
-7. **Configure .env file**
-   Open the `.env` file and update the database configuration:
-   ```env
-   DB_CONNECTION=sqlite
-   DB_DATABASE=/absolute/path/to/your/project/database/database.sqlite
-   ```
-   (Replace the path with the absolute path to your project)
-
-8. **Run migrations**
+7. **Run migrations**
    ```bash
    php artisan migrate
    ```
 
-9. **Build frontend assets**
+8. **Build frontend assets**
    ```bash
    npm run build
    ```
@@ -65,20 +57,14 @@ This is a Laravel-based resume project that showcases your professional profile 
    npm run dev
    ```
 
-10. **Start the development server**
+9. **Start the development server**
     ```bash
     php artisan serve
     ```
 
-11. **Access the application**
+10. **Access the application**
     Open your browser and visit: `http://localhost:8000`
 
-## Development
-
-- Run tests: `php artisan test`
-- Clear configuration cache: `php artisan config:clear`
-- Clear route cache: `php artisan route:clear`
-- Clear view cache: `php artisan view:clear`
 
 ## License
 
