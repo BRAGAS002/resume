@@ -13,7 +13,7 @@ This is a Laravel-based resume project that showcases your professional profile 
 
 1. **Clone the repository**
    ```bash
-   git clone [your-repository-url]
+   git clone (https://github.com/BRAGAS002/resume)
    cd resume
    ```
 
